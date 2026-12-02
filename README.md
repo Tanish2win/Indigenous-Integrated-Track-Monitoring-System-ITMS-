@@ -1,6 +1,4 @@
-Sure! Here's a **catchy and professional README introduction** you can use for your SIH25020 submission. This version covers the **Introduction**, **Problem Faced**, and an overview of your **Hardware + Software Solution** — all written in a concise, compelling tone suitable for a GitHub or documentation README:
 
----
 
 ## 🚆 Indigenous Contactless Integrated Track Monitoring System (ITMS) for Indian Railways
 
@@ -50,11 +48,4 @@ We propose a **next-gen ITMS platform** combining **state-of-the-art sensing har
   * Exportable formats: CSV, XML, JPEG, AVI
   * Synchronized video + data visualization dashboards
 * **Modular, Open, Scalable Architecture** built with Python, C++, OpenCV, and Docker
-
----
-
-This solution doesn’t just digitize rail inspection—it **redefines it**, with a flexible, standards-aligned, cost-efficient alternative that empowers Indian Railways with full control and innovation capability.
-
----
-
-Let me know if you'd like a shorter version for a pitch deck, or if you'd like to break this into sections for documentation (`docs/`, `hardware/`, `software/`, etc.).
+-------
